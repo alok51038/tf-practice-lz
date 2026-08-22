@@ -4,7 +4,7 @@ rgs = {
     location = "centralindia"
   }
   rg2 = {
-    name     = "demo_rg2"
+    name     = "demo_rg3"
     location = "centralindia"
   }
 }
